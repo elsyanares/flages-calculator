@@ -39,7 +39,8 @@ LANGUAGES = {
         "result_section": "Prediction Result",
         "poor_outcome": "Poor 24-Hour Neurological Outcome",
         "good_outcome": "Lower Probability of Failed 24-Hour Improvement",
-        "poor_desc": "No significant neurological improvement is predicted at 24 hours. Consider closer monitoring and escalation of care.",
+        "poor_desc": "No significant neurological improvement is predicted at 24 hours. Urgent neuroimaging to check for bleeding or persistent vessel blockages.
+Rescue endovascular therapy (EVT) may be considered.",
         "good_desc": "The probability of failed neurological improvement at 24 hours is lower, but still about half. Continue close post-thrombolysis monitoring.",
         "high_risk": "High Risk",
         "low_risk": "Lower Risk",
@@ -92,7 +93,8 @@ LANGUAGES = {
         "result_section": "Hasil Prediksi",
         "poor_outcome": "Hasil Neurologis Buruk 24 Jam",
         "good_outcome": "Probabilitas Lebih Rendah untuk Gagal Membaik pada 24 Jam",
-        "poor_desc": "Tidak ada perbaikan neurologis signifikan yang diprediksi pada 24 jam. Pertimbangkan pemantauan lebih ketat dan peningkatan perawatan.",
+        "poor_desc": "Diperkirakan tidak ada perbaikan neurologis yang bermakna dalam 24 jam. Lakukan pencitraan saraf segera untuk memeriksa adanya perdarahan atau sumbatan pembuluh darah yang menetap.
+Terapi endovaskular penyelamatan (rescue EVT) dapat dipertimbangkan.",
         "good_desc": "Probabilitas gagal membaik secara neurologis pada 24 jam lebih rendah, namun masih sekitar separuh. Lanjutkan pemantauan ketat pasca-trombolisis.",
         "high_risk": "Risiko Tinggi",
         "low_risk": "Risiko Lebih Rendah",
